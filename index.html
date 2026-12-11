@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TradeMate AI</title>
+<style>
+body{margin:0;background:#101827;color:white;font-family:Tahoma,Arial}
+header{padding:22px;background:#17243a;text-align:center}
+h1{color:#42d6a4}
+main{padding:16px;max-width:650px;margin:auto}
+.card{background:#1d2b42;padding:18px;border-radius:14px;margin:14px 0}
+button{background:#16a879;color:white;border:0;padding:13px;border-radius:9px;font-size:16px;width:100%;margin-top:10px}
+select{padding:12px;border-radius:8px;width:100%;margin:8px 0}
+.small{color:#a9bacb;font-size:13px}
+.green{color:#42d6a4}
+</style>
+</head>
+<body>
+<header>
+<h1>🤖 TradeMate AI</h1>
+<p>دستیار هوشمند مدیریت ارز دیجیتال</p>
+</header>
+<main>
+<div class="card">
+<h3>📊 داشبورد دارایی‌ها</h3>
+<p>وضعیت اتصال صرافی‌ها:</p>
+<p id="status" class="green">هنوز حسابی متصل نشده است</p>
+<p class="small">اتصال اولیه فقط خواندنی (Read Only) خواهد بود.</p>
+</div>
+<div class="card">
+<h3>🔎 بررسی ارزهای دیجیتال</h3>
+<select id="exchange">
+<option>صرافی اول</option>
+<option>صرافی دوم</option>
+</select>
+<button onclick="analyze()">شروع بررسی دارایی‌ها</button>
+<p id="result">برای شروع بررسی دکمه را بزنید.</p>
+</div>
+<div class="card">
+<h3>🧠 تحلیل هوشمند</h3>
+<p>هدف: بررسی نگهداری، فروش یا ریسک ارزها.</p>
+<p class="small">تحلیل‌ها پس از اتصال داده‌های واقعی فعال می‌شوند.</p>
+</div>
+<div class="card">
+<h3>🛡️ امنیت حساب</h3>
+<p>اتصال فقط خواندنی؛ بدون اجازه برداشت یا معامله خودکار.</p>
+</div>
+</main>
+<script>
+function analyze(){
+document.getElementById('result').innerText=
+'برای تحلیل واقعی، ابتدا باید API فقط خواندنی صرافی متصل شود.';
+}
+</script>
+</body>
+</html>
